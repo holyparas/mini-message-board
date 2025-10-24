@@ -1,0 +1,17 @@
+<html>
+  <head>
+    <title><%= title %></title>
+  </head>
+  <body>
+    <% messages.map((msg, index) => { %>
+    <p>
+      <%= msg.user %> : <%= msg.text %>
+      <a href="/messages/<%= index %>">View Details</a>
+    </p>
+
+    <p>Date: <%= msg.added %>\</p>
+    <% }); %>
+
+    <a href="/new">New Message Form</a>
+  </body>
+</html>
